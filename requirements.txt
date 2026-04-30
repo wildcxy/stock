@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+akshare>=1.16
+tushare>=1.4
+duckdb>=1.0
+streamlit>=1.30
+plotly>=5.18
+pyarrow>=14.0
